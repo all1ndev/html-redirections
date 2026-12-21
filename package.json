@@ -1,5 +1,5 @@
 {
-  "name": "@allindevelopers/html-redirections",
+  "name": "@all1ndev/html-redirections",
   "version": "1.1.2",
   "description": "Generate HTML redirections from json file",
   "keywords": [
@@ -19,5 +19,5 @@
   "bin": {
     "html-redirections": "./cli.js"
   },
-  "repository": "https://github.com/allindevelopers/html-redirections.git"
+  "repository": "https://github.com/all1ndev/html-redirections.git"
 }
